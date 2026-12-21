@@ -1,5 +1,5 @@
 {% set name = "mesa" %}
-{% set version = "3.5.4" %}
+{% set version = "3.5.5" %}
 {% set python_min = "3.12" %}
 
 package:
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/mesa-{{ version }}.tar.gz
-  sha256: fccf48817cf94dc9bbe1d031ced989c60cfe773883db72b2b8d86e0091d89739
+  sha256: 4fcfcd7c02288c30d08e1eba8073e31f0b456bb1ae353c6b793fc84f0923a11a
 
 
 
